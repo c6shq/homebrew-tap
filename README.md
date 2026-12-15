@@ -68,7 +68,9 @@ C6S_VERSION=v0.11.7 sh install-linux.sh
 The [immutable Linux preview release](https://github.com/c6shq/homebrew-tap/releases/tag/c6s-linux-v0.11.7)
 includes the archive, SBOM, installer, publisher public key, checksums, provenance
 and signatures. The publisher key fingerprint is
-`SHA256:Esv3OhmqQzqPeWRzSiHlnxmaq/3KWXMtjzte/2n2TIs`.
+`SHA256:JGJOocfdm0KOq2T5i4sbnxv4GLDcTggC5WutpHEKOhI` for v0.11.10 and later. Releases
+up to v0.11.9 were signed by the previous key, `SHA256:Esv3OhmqQzqPeWRzSiHlnxmaq/3KWXMtjzte/2n2TIs`,
+which was lost and rotated on 2026-12-15 (see the c6s-cli `docs/LINUX_RELEASE.md`).
 
 Linux uses the existing `stable` CLI channel and production server. Its credential
 adapter uses exportable software keys in the existing Secret Service, with no
