@@ -1,9 +1,9 @@
 cask "cerberus" do
-  version "0.7.10"
-  sha256 "7db0c09525ca1e686bf1ad99577b23ea8990f0c924cff2848a88751165d42f2b"
+  version "0.7.11"
+  sha256 "0959fe3febbd60102bd8943ab576b5537061306f3f47a676a3a3e7676244c272"
 
   url "https://github.com/c6shq/homebrew-tap/releases/download/cerberus-v#{version}/Cerberus_#{version}_darwin_universal.zip"
-  name "Cerberus"
+  name "c6s"
   desc "Native encrypted vault client for c6s"
   homepage "https://c6s.app/"
 
