@@ -1,9 +1,9 @@
 class C6sCli < Formula
   desc "Agent-friendly client for c6s — Cerberus"
   homepage "https://c6s.app/"
-  url "https://github.com/c6shq/homebrew-tap/releases/download/c6s-v0.11.10/c6s_v0.11.10_darwin_arm64.tar.gz"
-  version "0.11.10"
-  sha256 "12a6a1ce1de81d219521876c01fefd0469415721627ab797d7dd9351151db119"
+  url "https://github.com/c6shq/homebrew-tap/releases/download/c6s-v0.11.12/c6s_v0.11.12_darwin_arm64.tar.gz"
+  version "0.11.12"
+  sha256 "deb6c315db2948dbf6b20e981aae96d36a9dc489c67a16eb6f2066f427060fba"
   license "Apache-2.0"
   version_scheme 1
 
@@ -27,6 +27,9 @@ class C6sCli < Formula
     assert_match "typed wait diagnostics on stderr", shell_output("#{bin}/c6s request wait --help")
     assert_match "--min-validity", shell_output("#{bin}/c6s otp get --help")
     assert_match "--code-policy", shell_output("#{bin}/c6s otp policy --help")
+    assert_match "--ungrouped", shell_output("#{bin}/c6s item list --help")
+    assert_match "--group-state", shell_output("#{bin}/c6s item list --help")
+    assert_match "--name-stdin", shell_output("#{bin}/c6s item group --help")
     settings = JSON.parse(shell_output("#{bin}/c6s request config --json"))
     assert_equal 900, settings.fetch("approvalTTLSeconds")
     assert_equal 900, settings.fetch("executionTTLSeconds")
