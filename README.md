@@ -126,9 +126,35 @@ brew install c6shq/tap/c6s-cli
 brew test c6shq/tap/c6s-cli
 ```
 
-Tap syntax is checked on every push and pull request. The full macOS install,
-Gatekeeper, notarization, and executable test matrix is an explicit manual release
-gate so routine metadata edits do not consume the 10x-billed hosted macOS allowance.
+Tap syntax is checked on every push and pull request. The manual hosted macOS
+package matrix remains available for release qualification; run affected actual
+installation/executable tests when installation behavior, package structure,
+platform, channel or shared packaging contracts change. Do not repeatedly run
+unaffected package/channel tests merely because one immutable native version changed.
+
+For an existing native Cask whose **only packaging changes are version and
+checksum**, equivalent local release evidence is sufficient when all of the
+following are recorded for that exact revision:
+
+- The original same-version native artifact is qualified: exact reviewed source,
+  native build/hardening, signed universal executable, Apple notarization, staple
+  and Gatekeeper, and its exact application layout. Private/public immutable
+  readback and checksums must match the same original ZIP.
+- The Cask diff preserves URL template, application path, supported OS, installer,
+  uninstall and other behavior. `brew style` and `brew audit --cask --strict
+  --online` pass on that exact Cask and immutable versioned archive. An isolated
+  reviewed tap with task-local trust configuration is acceptable; do not disable
+  trust checks or change the owner's installed app merely to repeat qualification.
+- Ordinary tap syntax CI passes. Record the actual local and original release
+  receipts, and distinguish an unassigned/cancelled hosted job from a successful
+  job. If any required evidence is unavailable, hold rather than treating a skip
+  as success.
+
+This is not an exception to native signing/notarization, archive integrity or
+immutable publication. It does not imply installation on any existing owner's
+account/device; an actual install/upgrade is needed for changed installer or
+package behavior, using an isolated eligible test environment. The stable Cask,
+CLI Formulae and beta channel remain independently qualified release surfaces.
 
 See Homebrew's official [tap](https://docs.brew.sh/Taps), [Formula](https://docs.brew.sh/Formula-Cookbook),
 and [Cask](https://docs.brew.sh/Cask-Cookbook) documentation for the packaging model.
