@@ -1,6 +1,6 @@
 cask "cerberus" do
-  version "0.7.13"
-  sha256 "f716968d8fad7d827f442a80f437a85386e30a419089bf9c9bae9ebe24b0d973"
+  version "0.7.14"
+  sha256 "30c1e22bf76306e0f594fcdf432b401308ad3e2ed347d1d194bb6341d280a8bc"
 
   url "https://github.com/c6shq/homebrew-tap/releases/download/cerberus-v#{version}/Cerberus_#{version}_darwin_universal.zip"
   name "c6s"
