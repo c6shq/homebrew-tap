@@ -1,4 +1,4 @@
-cask "cerberus@beta" do
+cask "c6s@beta" do
   version "0.6.0-beta.3"
   sha256 "efc10ec464c81a51026f0579987acd8823301f07ea504a3323d097da9a2bd72e"
 

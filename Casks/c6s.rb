@@ -1,4 +1,4 @@
-cask "cerberus" do
+cask "c6s" do
   version "0.7.17"
   sha256 "411343a34585a10d9303204d2afb4ffe4248bd1c289eb6539bc7a879ee6e3c2d"
 

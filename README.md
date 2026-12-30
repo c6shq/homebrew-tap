@@ -87,19 +87,19 @@ requirements and diagnostics.
 | --- | --- | --- |
 | Formula | [`c6s-cli`](Formula/c6s-cli.rb) | Apple Silicon macOS CLI (`c6s`) |
 | Formula | [`c6s-beta`](Formula/c6s-beta.rb) | Concurrent CLI beta |
-| Cask | [`cerberus`](Casks/cerberus.rb) | Universal macOS 14+ native app |
-| Cask | [`cerberus@beta`](Casks/cerberus@beta.rb) | Concurrent macOS beta |
+| Cask | [`c6s`](Casks/c6s.rb) | Universal macOS 14+ native app |
+| Cask | [`c6s@beta`](Casks/c6s@beta.rb) | Concurrent macOS beta |
 
 Install the Developer ID-signed and Apple-notarized native app with:
 
 ```sh
-brew install --cask c6shq/tap/cerberus
+brew install --cask c6shq/tap/c6s
 ```
 
 Install the independently signed and notarized beta beside it with:
 
 ```sh
-brew install --cask c6shq/tap/cerberus@beta
+brew install --cask c6shq/tap/c6s@beta
 ```
 
 Local developers use the private desktop repository's `scripts/install-dev.sh` for
