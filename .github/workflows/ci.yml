@@ -62,17 +62,17 @@ jobs:
 
       - run: brew test c6shq/tap/c6s-beta
 
-      - run: brew audit --cask --strict --online c6shq/tap/cerberus
+      - run: brew audit --cask --strict --online c6shq/tap/c6s
 
-      - run: brew install --cask c6shq/tap/cerberus
+      - run: brew install --cask c6shq/tap/c6s
 
       - run: codesign --verify --deep --strict --verbose=2 /Applications/Cerberus.app
 
       - run: xcrun stapler validate /Applications/Cerberus.app
 
-      - run: brew audit --cask --strict --online c6shq/tap/cerberus@beta
+      - run: brew audit --cask --strict --online c6shq/tap/c6s@beta
 
-      - run: brew install --cask c6shq/tap/cerberus@beta
+      - run: brew install --cask c6shq/tap/c6s@beta
 
       - run: codesign --verify --deep --strict --verbose=2 '/Applications/Cerberus Beta.app'
 
