@@ -26,7 +26,7 @@ class C6sCli < Formula
     assert_match "outputSuppressed", shell_output("#{bin}/c6s request execute --help")
     assert_match "typed wait diagnostics on stderr", shell_output("#{bin}/c6s request wait --help")
     assert_match "--min-validity", shell_output("#{bin}/c6s otp get --help")
-    assert_match "--code-policy", shell_output("#{bin}/c6s otp policy --help")
+    assert_match "--duration", shell_output("#{bin}/c6s otp session --help")
     assert_match "--ungrouped", shell_output("#{bin}/c6s item list --help")
     assert_match "--group-state", shell_output("#{bin}/c6s item list --help")
     assert_match "--name-stdin", shell_output("#{bin}/c6s item group --help")
