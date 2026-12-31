@@ -1,21 +1,21 @@
 cask "c6s" do
-  version "0.7.17"
-  sha256 "411343a34585a10d9303204d2afb4ffe4248bd1c289eb6539bc7a879ee6e3c2d"
+  version "0.7.18"
+  sha256 "0ab326df9078b203db6b50261a09e6788c719ffa0d79a108d2b9e73a5a0a48e3"
 
-  url "https://github.com/c6shq/homebrew-tap/releases/download/cerberus-v#{version}/Cerberus_#{version}_darwin_universal.zip"
+  url "https://github.com/c6shq/homebrew-tap/releases/download/c6s-macos-v#{version}/c6s-macos_#{version}_darwin_universal.zip"
   name "c6s"
   desc "Native encrypted vault client for c6s"
   homepage "https://c6s.app/"
 
   livecheck do
     url :url
-    regex(/^cerberus[._-]v?(\d+(?:\.\d+)+)$/i)
+    regex(/^c6s-macos[._-]v?(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end
 
   depends_on macos: :sonoma
 
-  app "Cerberus.app"
+  app "c6s.app"
 
   zap trash: [
     "~/Library/Application Scripts/link.whitekiwi.c6s.desktop",

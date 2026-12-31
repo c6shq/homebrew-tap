@@ -66,9 +66,9 @@ jobs:
 
       - run: brew install --cask c6shq/tap/c6s
 
-      - run: codesign --verify --deep --strict --verbose=2 /Applications/Cerberus.app
+      - run: codesign --verify --deep --strict --verbose=2 /Applications/c6s.app
 
-      - run: xcrun stapler validate /Applications/Cerberus.app
+      - run: xcrun stapler validate /Applications/c6s.app
 
       - run: brew audit --cask --strict --online c6shq/tap/c6s@beta
 
