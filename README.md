@@ -77,9 +77,7 @@ adapter uses exportable software keys in the existing Secret Service, with no
 hardware or biometric protection. Headless SSH/container sessions without that
 service cannot perform credential operations. The preview does not complete
 live-account/approval acceptance or the supported Ubuntu-version matrix. No Linux
-ARM64 package is published. See the [English](https://docs.c6s.app/install/cli)
-or [Korean](https://docs.c6s.app/ko/install/cli) guide for session
-requirements and diagnostics.
+ARM64 package is published.
 
 ## Packages
 
