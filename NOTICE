@@ -6,8 +6,9 @@ other packaging metadata stored in this repository.
 
 It does not apply to c6s CLI or Cerberus application binaries downloaded by that
 metadata. Artifacts remain copyright © 2026 Jihoon Jang (장지훈) and are governed by
-their included license notices. The current c6s CLI archive includes Apache-2.0;
-the Cerberus native applications and hosted service have separate terms at
+their included license notices. The c6s CLI is GPL-3.0-only, and
+its releases up to v0.11.16 are Apache-2.0. The Cerberus native applications and
+hosted service have separate terms at
 https://c6svault.com/terms/.
 
 Third-party components embedded in an artifact remain subject to their respective
