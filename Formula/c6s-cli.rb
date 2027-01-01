@@ -1,9 +1,9 @@
 class C6sCli < Formula
   desc "Agent-friendly client for c6s — Cerberus"
   homepage "https://c6svault.com/"
-  url "https://github.com/c6shq/homebrew-tap/releases/download/c6s-v0.16.0/c6s_v0.16.0_darwin_arm64.tar.gz"
-  version "0.16.0"
-  sha256 "8669ab0d01b99e5a1f215799077240e498ce03fa34f32a50594fc938bd4fc080"
+  url "https://github.com/c6shq/homebrew-tap/releases/download/c6s-v0.17.0/c6s_v0.17.0_darwin_arm64.tar.gz"
+  version "0.17.0"
+  sha256 "b1f482dc43fad323c98b5488e7ab2211c6f23b9a899d9ad8a89cb1a1d2d9b694"
   license "GPL-3.0-only"
   version_scheme 1
 
