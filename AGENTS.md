@@ -1,4 +1,4 @@
-# c6shq tap agent guidance
+# c6svault tap agent guidance
 
 - Treat every tracked file and release asset as public.
 - Mirror only reviewed, checksummed release artifacts; never publish private source,

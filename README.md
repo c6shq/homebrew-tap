@@ -1,4 +1,4 @@
-# c6shq/tap
+# c6svault/tap
 
 Public Homebrew distribution metadata and reviewed binary releases for
 [c6s — Cerberus](https://c6svault.com).
@@ -10,7 +10,7 @@ release assets intended for distribution.
 ## Install the CLI on macOS
 
 ```sh
-brew install c6shq/tap/c6s-cli
+brew install c6svault/tap/c6s-cli
 ```
 
 The fully qualified name makes Homebrew trust only the selected Formula. Upgrades and
@@ -19,7 +19,7 @@ removal then use `brew upgrade c6s-cli` and `brew uninstall c6s-cli`.
 Install the concurrently usable pre-release CLI as `c6s-beta`:
 
 ```sh
-brew install c6shq/tap/c6s-beta
+brew install c6svault/tap/c6s-beta
 ```
 
 The two Formulae use separate executable names, account profiles, Keychain services,
@@ -43,7 +43,7 @@ user:
 
 ```sh
 sudo apt install curl ca-certificates python3 openssh-client
-curl -fsSL https://github.com/c6shq/homebrew-tap/releases/download/c6s-linux-latest/install-linux.sh | sh
+curl -fsSL https://github.com/c6svault/homebrew-tap/releases/download/c6s-linux-latest/install-linux.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 c6s version
 c6s channel
@@ -61,11 +61,11 @@ configuration if needed. Notices are installed under
 To pin a version:
 
 ```sh
-curl -fsSL https://github.com/c6shq/homebrew-tap/releases/download/c6s-linux-v0.11.7/install-linux.sh -o install-linux.sh
+curl -fsSL https://github.com/c6svault/homebrew-tap/releases/download/c6s-linux-v0.11.7/install-linux.sh -o install-linux.sh
 C6S_VERSION=v0.11.7 sh install-linux.sh
 ```
 
-The [immutable Linux preview release](https://github.com/c6shq/homebrew-tap/releases/tag/c6s-linux-v0.11.7)
+The [immutable Linux preview release](https://github.com/c6svault/homebrew-tap/releases/tag/c6s-linux-v0.11.7)
 includes the archive, SBOM, installer, publisher public key, checksums, provenance
 and signatures. The publisher key fingerprint is
 `SHA256:JGJOocfdm0KOq2T5i4sbnxv4GLDcTggC5WutpHEKOhI` for v0.11.10 and later. Releases
@@ -91,13 +91,13 @@ ARM64 package is published.
 Install the Developer ID-signed and Apple-notarized native app with:
 
 ```sh
-brew install --cask c6shq/tap/c6s
+brew install --cask c6svault/tap/c6s
 ```
 
 Install the independently signed and notarized beta beside it with:
 
 ```sh
-brew install --cask c6shq/tap/c6s@beta
+brew install --cask c6svault/tap/c6s@beta
 ```
 
 Local developers use the private desktop repository's `scripts/install-dev.sh` for
@@ -106,7 +106,7 @@ the separate `Cerberus Dev.app` identity.
 ## Release boundary
 
 Each public `c6s-v*` release must be a byte-for-byte mirror of the private, reviewed
-`c6shq/c6s-cli` archive, `checksums.txt`, and `install.sh`. Never publish source
+`c6svault/c6s-cli` archive, `checksums.txt`, and `install.sh`. Never publish source
 archives, credentials, internal configuration, workflow artifacts, or unreleased
 builds here.
 
@@ -119,9 +119,9 @@ or its Formula when publishing a Linux preview.
 
 ```sh
 brew style Formula/c6s-cli.rb
-brew audit --strict --online c6shq/tap/c6s-cli
-brew install c6shq/tap/c6s-cli
-brew test c6shq/tap/c6s-cli
+brew audit --strict --online c6svault/tap/c6s-cli
+brew install c6svault/tap/c6s-cli
+brew test c6svault/tap/c6s-cli
 ```
 
 Tap syntax is checked on every push and pull request. The manual hosted macOS
