@@ -1,7 +1,7 @@
 # c6shq/tap
 
 Public Homebrew distribution metadata and reviewed binary releases for
-[c6s — Cerberus](https://c6s.app).
+[c6s — Cerberus](https://c6svault.com).
 
 The application source repositories remain private. This repository contains only
 public Formula/Cask definitions, checksum manifests, installer scripts, and binary
@@ -29,7 +29,7 @@ device identities, and encrypted local vaults. Verify them with `c6s channel` an
 Without Homebrew:
 
 ```sh
-curl -fsSL https://c6s.app/install.sh | sh
+curl -fsSL https://c6svault.com/install.sh | sh
 ```
 
 The macOS CLI supports Apple Silicon macOS 14+. Both installation paths verify the
