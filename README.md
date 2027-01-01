@@ -25,9 +25,9 @@ To install without Homebrew or on Ubuntu, see the
 `c6s-beta` and `c6s@beta` are old test versions that run beside the normal ones. They don't
 get updates now.
 
-This repository's [releases](https://github.com/c6svault/homebrew-tap/releases) hold the Mac
-app and the command line tool up to v0.19.0. Newer versions of the tool are released in
-[c6svault/cli](https://github.com/c6svault/cli/releases).
+The Mac app's [releases](https://github.com/c6svault/homebrew-tap/releases) are in this
+repository, next to old releases of the command line tool. New versions of the tool, from
+v0.19.1, are released in [c6svault/cli](https://github.com/c6svault/cli/releases).
 
 ## Help
 
