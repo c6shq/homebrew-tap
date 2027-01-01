@@ -2,7 +2,7 @@ cask "c6s" do
   version "0.7.24"
   sha256 "a3cdb2936371839b1b773e8d081476cc2f86e054b6e577fe7fefc1ff34849652"
 
-  url "https://github.com/c6shq/homebrew-tap/releases/download/c6s-macos-v#{version}/c6s-macos_#{version}_darwin_universal.zip"
+  url "https://github.com/c6svault/homebrew-tap/releases/download/c6s-macos-v#{version}/c6s-macos_#{version}_darwin_universal.zip"
   name "c6s"
   desc "Native encrypted vault client for c6s"
   homepage "https://c6svault.com/"

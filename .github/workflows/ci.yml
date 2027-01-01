@@ -32,7 +32,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - run: brew test-bot --only-tap-syntax --tap=c6shq/tap
+      - run: brew test-bot --only-tap-syntax --tap=c6svault/tap
 
   packages:
     # Formula/Cask downloads, Gatekeeper, and notarization checks are an explicit
@@ -50,29 +50,29 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - run: brew audit --strict --online c6shq/tap/c6s-cli
+      - run: brew audit --strict --online c6svault/tap/c6s-cli
 
-      - run: brew install c6shq/tap/c6s-cli
+      - run: brew install c6svault/tap/c6s-cli
 
-      - run: brew test c6shq/tap/c6s-cli
+      - run: brew test c6svault/tap/c6s-cli
 
-      - run: brew audit --strict --online c6shq/tap/c6s-beta
+      - run: brew audit --strict --online c6svault/tap/c6s-beta
 
-      - run: brew install c6shq/tap/c6s-beta
+      - run: brew install c6svault/tap/c6s-beta
 
-      - run: brew test c6shq/tap/c6s-beta
+      - run: brew test c6svault/tap/c6s-beta
 
-      - run: brew audit --cask --strict --online c6shq/tap/c6s
+      - run: brew audit --cask --strict --online c6svault/tap/c6s
 
-      - run: brew install --cask c6shq/tap/c6s
+      - run: brew install --cask c6svault/tap/c6s
 
       - run: codesign --verify --deep --strict --verbose=2 /Applications/c6s.app
 
       - run: xcrun stapler validate /Applications/c6s.app
 
-      - run: brew audit --cask --strict --online c6shq/tap/c6s@beta
+      - run: brew audit --cask --strict --online c6svault/tap/c6s@beta
 
-      - run: brew install --cask c6shq/tap/c6s@beta
+      - run: brew install --cask c6svault/tap/c6s@beta
 
       - run: codesign --verify --deep --strict --verbose=2 '/Applications/Cerberus Beta.app'
 
