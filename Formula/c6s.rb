@@ -1,8 +1,8 @@
 class C6s < Formula
   desc "Use passwords and keys from c6s without showing them to agents"
   homepage "https://c6svault.com/"
-  url "https://github.com/c6svault/cli/releases/download/v0.21.1/c6s_v0.21.1_darwin_arm64.tar.gz"
-  sha256 "462bd6f1ef82c86f2ede7fd07f7c1f9816428aacc3913a00dc01f33babde9832"
+  url "https://github.com/c6svault/cli/releases/download/v0.22.0/c6s_v0.22.0_darwin_arm64.tar.gz"
+  sha256 "b1c0c3ea2afbc0d81dce101be22d57759e7463060f951f2f8175e814708dd0d4"
   license "GPL-3.0-only"
   version_scheme 1
 
