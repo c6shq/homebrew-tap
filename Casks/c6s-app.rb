@@ -1,6 +1,6 @@
 cask "c6s-app" do
-  version "0.8.0"
-  sha256 "7442d8b64090460650c8fc9ff80cf85f4e72788df05191a1cd119bb462c4599b"
+  version "0.9.0"
+  sha256 "57d104c75fdd1725fcbfacdf3d6cd975b36e4dd1f8736bd17ab46e414bdcccd1"
 
   url "https://github.com/c6svault/homebrew-tap/releases/download/c6s-macos-v#{version}/c6s-macos_#{version}_darwin_universal.zip"
   name "c6s"
