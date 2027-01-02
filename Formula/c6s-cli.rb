@@ -1,5 +1,5 @@
 class C6sCli < Formula
-  desc "Agent-friendly client for c6s — Cerberus"
+  desc "Use passwords and keys from c6s without showing them to agents"
   homepage "https://c6svault.com/"
   url "https://github.com/c6svault/cli/releases/download/v0.20.0/c6s_v0.20.0_darwin_arm64.tar.gz"
   sha256 "1e2ebfff80cb5da0bf5ffc4a82e7babe6399775db365e5d5ca328b00132a3f80"
