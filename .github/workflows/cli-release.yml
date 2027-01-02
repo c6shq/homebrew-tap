@@ -1,0 +1,48 @@
+name: CLI release
+
+# The release workflow of c6svault/cli pushes the new version to a cli-release/ branch.
+# Its deploy key can't open a pull request, so this workflow opens it, and merges it
+# after the same check that every pull request gets.
+on:
+  push:
+    branches: ['cli-release/**']
+
+permissions: {}
+
+concurrency:
+  group: cli-release
+  cancel-in-progress: false
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/ci.yml
+
+  merge:
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Open and merge the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          files="$(gh api "repos/$GH_REPO/compare/main...$GITHUB_SHA" --jq '.files[].filename')"
+          case "$files" in
+            Formula/c6s-cli.rb|Formula/c6s-beta.rb) ;;
+            *) printf 'Only one CLI formula may change here, not:\n%s\n' "$files" >&2; exit 1 ;;
+          esac
+          number="$(gh pr list --head "$GITHUB_REF_NAME" --base main --json number --jq '.[0].number // empty')"
+          if [ -z "$number" ]; then
+            title="$(gh api "repos/$GH_REPO/commits/$GITHUB_SHA" --jq '.commit.message | split("\n")[0]')"
+            gh pr create --head "$GITHUB_REF_NAME" --base main --title "$title" \
+              --body "Opened by the release workflow of c6svault/cli. Checked in $GITHUB_SERVER_URL/$GH_REPO/actions/runs/$GITHUB_RUN_ID."
+            number="$(gh pr view "$GITHUB_REF_NAME" --json number --jq .number)"
+          fi
+          gh pr merge "$number" --squash --match-head-commit "$GITHUB_SHA"

@@ -11,7 +11,9 @@
   version/checksum-only update can use exact original native qualification and
   local audit; changed installation behavior requires actual affected install/test.
 - Commit with `{type}: {imperative message}`.
-- The release workflow of `c6svault/cli` updates `Formula/c6s-cli.rb` on `main` by itself.
+- The release workflow of `c6svault/cli` pushes the new `Formula/c6s-cli.rb` to a
+  `cli-release/` branch. [cli-release.yml](.github/workflows/cli-release.yml) checks it,
+  opens a pull request and merges it. Don't push other work to such a branch.
   Keep that file's name and its `url` and `sha256` layout. The release and verification
   rules of the CLI are in
   [docs/RELEASE.md](https://github.com/c6svault/cli/blob/main/docs/RELEASE.md).
