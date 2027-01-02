@@ -35,7 +35,7 @@ jobs:
           set -euo pipefail
           files="$(gh api "repos/$GH_REPO/compare/main...$GITHUB_SHA" --jq '.files[].filename')"
           case "$files" in
-            Formula/c6s-cli.rb|Formula/c6s-beta.rb) ;;
+            Formula/c6s.rb|Formula/c6s-beta.rb) ;;
             *) printf 'Only one CLI formula may change here, not:\n%s\n' "$files" >&2; exit 1 ;;
           esac
           number="$(gh pr list --head "$GITHUB_REF_NAME" --base main --json number --jq '.[0].number // empty')"
