@@ -7,15 +7,27 @@ a secret without seeing it. c6s is in beta.
 
 | | Command | Needs |
 | --- | --- | --- |
-| Command line | `brew install c6svault/tap/c6s-cli` | Apple silicon, macOS 14 |
-| Mac app | `brew install --cask c6svault/tap/c6s` | macOS 14 |
+| Command line | `brew install c6svault/tap/c6s` | Apple silicon, macOS 14 |
+| Mac app | `brew install --cask c6svault/tap/c6s-app` | macOS 14 |
 
 Create your account on an iPhone first, with the
 [TestFlight beta](https://testflight.apple.com/join/mGC5A6fv). It approves the command line
 tool and the Mac app.
 
-Update with `brew upgrade c6s-cli` and `brew upgrade --cask c6s`. Remove with
-`brew uninstall c6s-cli` and `brew uninstall --cask c6s`.
+Update with `brew upgrade c6s` and `brew upgrade --cask c6s-app`. Remove with
+`brew uninstall c6s` and `brew uninstall --cask c6s-app`.
+
+### Installed before 2 January 2027?
+
+The command line tool was called `c6s-cli` and the Mac app `c6s`. Move your copy to the new
+name once, or it gets no more updates:
+
+```sh
+brew update
+brew trust c6svault/tap
+brew migrate c6s-cli      # command line tool
+brew migrate --cask c6s   # Mac app
+```
 
 To install without Homebrew or on Ubuntu, see the
 [command line tool](https://github.com/c6svault/cli#install).

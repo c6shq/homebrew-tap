@@ -1,4 +1,4 @@
-cask "c6s" do
+cask "c6s-app" do
   version "0.7.24"
   sha256 "a3cdb2936371839b1b773e8d081476cc2f86e054b6e577fe7fefc1ff34849652"
 

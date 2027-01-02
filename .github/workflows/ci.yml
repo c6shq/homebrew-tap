@@ -51,11 +51,11 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - run: brew audit --strict --online c6svault/tap/c6s-cli
+      - run: brew audit --strict --online c6svault/tap/c6s
 
-      - run: brew install c6svault/tap/c6s-cli
+      - run: brew install c6svault/tap/c6s
 
-      - run: brew test c6svault/tap/c6s-cli
+      - run: brew test c6svault/tap/c6s
 
       - run: brew audit --strict --online c6svault/tap/c6s-beta
 
@@ -63,9 +63,9 @@ jobs:
 
       - run: brew test c6svault/tap/c6s-beta
 
-      - run: brew audit --cask --strict --online c6svault/tap/c6s
+      - run: brew audit --cask --strict --online c6svault/tap/c6s-app
 
-      - run: brew install --cask c6svault/tap/c6s
+      - run: brew install --cask c6svault/tap/c6s-app
 
       - run: codesign --verify --deep --strict --verbose=2 /Applications/c6s.app
 

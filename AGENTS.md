@@ -3,15 +3,16 @@
 - Treat every tracked file and release asset as public.
 - Mirror only reviewed, checksummed release artifacts; never publish private source,
   credentials, configuration, workflow artifacts, or unreleased builds.
-- Keep the CLI as a Formula. Add the `c6s` Cask only for a signed and notarized
-  native `.app` release.
+- The CLI is the Formula `c6s`. The Mac app is the Cask `c6s-app`, updated only for a signed
+  and notarized release. `formula_renames.json` and `cask_renames.json` move copies that
+  were installed as `c6s-cli` and `c6s`: keep them.
 - Use immutable versioned URLs and exact SHA-256 checksums.
 - Run `brew style` and strict online `brew audit` for changed metadata. Follow
   [Mac app releases](#mac-app-releases): an unchanged native Cask
   version/checksum-only update can use exact original native qualification and
   local audit; changed installation behavior requires actual affected install/test.
 - Commit with `{type}: {imperative message}`.
-- The release workflow of `c6svault/cli` pushes the new `Formula/c6s-cli.rb` to a
+- The release workflow of `c6svault/cli` pushes the new `Formula/c6s.rb` to a
   `cli-release/` branch. [cli-release.yml](.github/workflows/cli-release.yml) checks it,
   opens a pull request and merges it. Don't push other work to such a branch.
   Keep that file's name and its `url` and `sha256` layout. The release and verification

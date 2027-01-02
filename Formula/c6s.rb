@@ -1,4 +1,4 @@
-class C6sCli < Formula
+class C6s < Formula
   desc "Use passwords and keys from c6s without showing them to agents"
   homepage "https://c6svault.com/"
   url "https://github.com/c6svault/cli/releases/download/v0.20.0/c6s_v0.20.0_darwin_arm64.tar.gz"
