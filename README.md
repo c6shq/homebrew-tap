@@ -17,8 +17,17 @@ tool and the Mac app.
 Update with `brew upgrade c6s` and `brew upgrade --cask c6s-app`. Remove with
 `brew uninstall c6s` and `brew uninstall --cask c6s-app`.
 
-The command line tool was called `c6s-cli` and the Mac app `c6s` before. `brew update` and
-`brew upgrade` move an installed copy to the new name.
+### Installed before 2 January 2027?
+
+The command line tool was called `c6s-cli` and the Mac app `c6s`. Move your copy to the new
+name once, or it gets no more updates:
+
+```sh
+brew update
+brew trust c6svault/tap
+brew migrate c6s-cli      # command line tool
+brew migrate --cask c6s   # Mac app
+```
 
 To install without Homebrew or on Ubuntu, see the
 [command line tool](https://github.com/c6svault/cli#install).
