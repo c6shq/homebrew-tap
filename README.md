@@ -10,9 +10,8 @@ a secret without seeing it. c6s is in beta.
 | Command line | `brew install c6svault/tap/c6s` | Apple silicon, macOS 14 |
 | Mac app | `brew install --cask c6svault/tap/c6s-app` | macOS 14 |
 
-Create your account on an iPhone first, with the
-[TestFlight beta](https://testflight.apple.com/join/mGC5A6fv). It approves the command line
-tool and the Mac app.
+Create your account on an iPhone first. The iPhone app is a beta that you install from a
+TestFlight invitation mail. It approves the command line tool and the Mac app.
 
 Update with `brew upgrade c6s` and `brew upgrade --cask c6s-app`. Remove with
 `brew uninstall c6s` and `brew uninstall --cask c6s-app`.
